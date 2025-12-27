@@ -4,8 +4,6 @@ Welcome to my solutions for the **[AdventJS 2025](https://adventjs.dev/)** chall
 
 This repository contains my personal solutions to the 25 programming challenges proposed by **[midudev](https://midu.dev/)** for the year 2025. Each challenge is designed to improve logic and coding skills using JavaScript/TypeScript.
 
-![AdventJS 2025](https://adventjs.dev/og.png)
-
 ## 🛠️ Technologies & Tools
 
 - **Language:** [TypeScript](https://www.typescriptlang.org/)
@@ -66,6 +64,3 @@ If you want to run the solutions and tests locally:
 | 23 | [Min Steps to Deliver](challenge-23/README.md) | 🟡 Medio | [solution.ts](challenge-23/solution.ts) |
 | 24 | [Tree Synchronization](challenge-24/README.md) | 🟢 Fácil | [solution.ts](challenge-24/solution.ts) |
 | 25 | [Magical Language](challenge-25/README.md) | 🟡 Medio | [solution.ts](challenge-25/solution.ts) |
-
----
-
